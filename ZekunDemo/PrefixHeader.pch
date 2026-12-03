@@ -1,0 +1,21 @@
+//
+//  PrefixHeader.pch
+//  ZekunDemo
+//
+//  只放全工程都要用的宏与配置头。
+//  原工程在这里 #import <SDWebImage/SDInternalMacros.h> 只为了拿 @weakify/@strongify，
+//  这会让每个编译单元都依赖 SDWebImage，没装 Pods 时直接编译失败。这里改为自带定义。
+//
+
+#ifndef PrefixHeader_pch
+#define PrefixHeader_pch
+
+#import <UIKit/UIKit.h>
+#import <Foundation/Foundation.h>
+#import "AppConfig.h"
+
+/// weak/strong self 快捷宏（等价于 SDWebImage 的同名宏）。
+#define zk_weakify(object)      __weak __typeof__(object) zk_weak_##object = object;
+#define zk_strongify(object)    __strong __typeof__(object) object = zk_weak_##object;
+
+#endif /* PrefixHeader_pch */

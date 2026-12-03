@@ -1,0 +1,10 @@
+/*
+  InfoPlist.strings (zh-Hans)
+  ZekunDemo
+*/
+
+NSCameraUsageDescription = "用于扫码进入小程序的体验版";
+NSLocationWhenInUseUsageDescription = "小程序在您授权后可能使用位置信息";
+NSMicrophoneUsageDescription = "小程序在您授权后可能使用麦克风";
+NSPhotoLibraryAddUsageDescription = "用于把小程序中的图片保存到相册";
+NSPhotoLibraryUsageDescription = "用于从小程序中选择图片上传";

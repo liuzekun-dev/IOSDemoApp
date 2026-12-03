@@ -1,0 +1,1057 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5915EB876EC11C7F464F5397 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 07B5FD382EFC536CA59C792B /* AppDelegate.m */; };
+		8EF396ADA0C1A6CA6E498D97 /* MinipDownloader.m in Sources */ = {isa = PBXBuildFile; fileRef = 4446C5026BFED756FF769E0F /* MinipDownloader.m */; };
+		3AD45B101E6E07C96C61F7AC /* MinipLauncher.m in Sources */ = {isa = PBXBuildFile; fileRef = 7AFA7CB481AD31A5A0DEBFEA /* MinipLauncher.m */; };
+		3177CD93E2D959F45BD88775 /* ZKBaseNavigationVC.m in Sources */ = {isa = PBXBuildFile; fileRef = C90027CEF205ED3139A5B8EF /* ZKBaseNavigationVC.m */; };
+		245EB66D8AA6AEC62AB9EBAA /* ZekunHostBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 240A97C33FD8896E3B9D0A7E /* ZekunHostBridge.m */; };
+		EC01CCDA4EF61431E7DAB7D3 /* ZekunMenuItems.m in Sources */ = {isa = PBXBuildFile; fileRef = 3080B992243964911CB6E15E /* ZekunMenuItems.m */; };
+		88D3AA6DF203DADAC88AF9BB /* AppConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = F34E07815CCB12BFF7C9E450 /* AppConfig.m */; };
+		406C3EFF5AA733AD0E5B112B /* IndexVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 65753B3AD757704834FFD24A /* IndexVC.m */; };
+		92068752AE59324488765432 /* AccessTokenAPI.m in Sources */ = {isa = PBXBuildFile; fileRef = 9021253DE9E3F99F42AD2DEF /* AccessTokenAPI.m */; };
+		4D0CF5AC62A0A39360B32155 /* DeveloperLogin.m in Sources */ = {isa = PBXBuildFile; fileRef = BDC05D197C5955382FA47B1F /* DeveloperLogin.m */; };
+		E4533AFE484AC77EEF2BF48E /* MinipAPI.m in Sources */ = {isa = PBXBuildFile; fileRef = 219E3A719829F95894CA406F /* MinipAPI.m */; };
+		9B2838C2D686679C921B1ED6 /* MinipInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 76F9DCB7324E8FCD655FB597 /* MinipInfo.m */; };
+		14B4B32C50CABC5EDF5E128A /* ObsProxyAPI.m in Sources */ = {isa = PBXBuildFile; fileRef = 580C1287737009200AE30609 /* ObsProxyAPI.m */; };
+		C0F39D96400B250949FB1469 /* MinipCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 675D49B31F6A7ACEF745E96D /* MinipCell.m */; };
+		18FE6FC5E5E384BAB9686726 /* MinipListDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 14A74BB917298998EF48D071 /* MinipListDataSource.m */; };
+		508E765BF0554FC5C8AF6120 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 4715AD8BEC58F1A1520F2CBA /* main.m */; };
+		4EC640B0E0E89F0C4410EB84 /* RunningVC.m in Sources */ = {isa = PBXBuildFile; fileRef = B3D458DA4792B1B397E78227 /* RunningVC.m */; };
+		9968891555AAEEF4B9438DEF /* RunningCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 2627136696F2842EEDA6AADE /* RunningCell.m */; };
+		0AE6AEEFE13EFBF910D65687 /* RunningDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = D1BEC8F1293B258821D3F623 /* RunningDataSource.m */; };
+		B0534F5EBD958134105F39AE /* SettingVC.m in Sources */ = {isa = PBXBuildFile; fileRef = FA243B3C26E277C1A8F72A03 /* SettingVC.m */; };
+		8C14088255F16740DAE43006 /* EventReporter.m in Sources */ = {isa = PBXBuildFile; fileRef = 924E9D4B923979A386569C3B /* EventReporter.m */; };
+		75BD119C058FC125832A17AE /* PerformanceReport.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B18400D0DB4658931052F2 /* PerformanceReport.m */; };
+		8B6049410A4A5E547EE1391D /* SandboxPaths.m in Sources */ = {isa = PBXBuildFile; fileRef = B5E01BBC14B1A8C9BBED353D /* SandboxPaths.m */; };
+		3A86AC3C2DD5FB270B170057 /* UIColor+Hex.m in Sources */ = {isa = PBXBuildFile; fileRef = C9ACCBF5C54811B43F601404 /* UIColor+Hex.m */; };
+		29AAD0C035EAD240CA60C6FF /* XCTestCase+Zekun.m in Sources */ = {isa = PBXBuildFile; fileRef = EB61775CAEEFB7E62EB98B51 /* XCTestCase+Zekun.m */; };
+		DEEF94D9D2929D6D1A8EE58F /* ZKUITestUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = 00AF367DE8F670D9331BBEC2 /* ZKUITestUtils.m */; };
+		DFA3F141375DE19AB9D85F4D /* ZekunBScanCode.m in Sources */ = {isa = PBXBuildFile; fileRef = 679405FF04D603B645E7CAB0 /* ZekunBScanCode.m */; };
+		9041986D8A093B2037B9A92D /* ZekunBackgroundTest.m in Sources */ = {isa = PBXBuildFile; fileRef = BC8ADF31D08A0F9B349C2286 /* ZekunBackgroundTest.m */; };
+		3AD5F3A7B56975571193439B /* ZekunCamera.m in Sources */ = {isa = PBXBuildFile; fileRef = A972A2BB02C21EC25B076799 /* ZekunCamera.m */; };
+		B3320BC171868896A7BA2E43 /* ZekunCanIUse.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D96A5629774A5A84F6D59D0 /* ZekunCanIUse.m */; };
+		DE5B6D4C6121EC34604179C7 /* ZekunChooseContactTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 8F8A265898A030C42F85BEB2 /* ZekunChooseContactTest.m */; };
+		4DD0932E16DB03AB161E657E /* ZekunChooseImageApiTest.m in Sources */ = {isa = PBXBuildFile; fileRef = D6C4FD89AE2503033BD2540E /* ZekunChooseImageApiTest.m */; };
+		CE5018A2553D775FA1EF5878 /* ZekunCompressImageTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 2AE544635CC8EE856977CD1F /* ZekunCompressImageTest.m */; };
+		33C7BCA3BCEF8931BCBC365F /* ZekunCoverImageTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 71A2A935FA0E3DA3B0E1C392 /* ZekunCoverImageTest.m */; };
+		B82E8A9DD6D6D3AA8C7FEE6A /* ZekunCoverViewTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 79421310721079E72A000AAB /* ZekunCoverViewTest.m */; };
+		0B80C36DEE581D058C7E53B1 /* ZekunDeleteApp.m in Sources */ = {isa = PBXBuildFile; fileRef = 9A6158202393E0F317ABEF56 /* ZekunDeleteApp.m */; };
+		361FF387DE66735BE630507B /* ZekunExitAppTest.m in Sources */ = {isa = PBXBuildFile; fileRef = FC53AEAF703E94EC2F34B133 /* ZekunExitAppTest.m */; };
+		D027B58CA7C6DD8ACA90A155 /* ZekunFileApiTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 18FC1936CB123DCF7E5879AD /* ZekunFileApiTest.m */; };
+		A353D40CF55540A9B13481A3 /* ZekunGetBatteryInfoTest.m in Sources */ = {isa = PBXBuildFile; fileRef = DB5670ED7DB6E44CA1EE0CC6 /* ZekunGetBatteryInfoTest.m */; };
+		0A6870AF79FDF8336DE50C94 /* ZekunGetImageInfoApiTest.m in Sources */ = {isa = PBXBuildFile; fileRef = BD44F041283FCBCF0652F629 /* ZekunGetImageInfoApiTest.m */; };
+		80AD63E1A4A76EDBCDD83F17 /* ZekunGetMenuRectApiTest.m in Sources */ = {isa = PBXBuildFile; fileRef = C98C5986EDA0AD1EB7012BB1 /* ZekunGetMenuRectApiTest.m */; };
+		B6FDEF0F95F3537DE0D915CF /* ZekunGetNetworkTypeApi.m in Sources */ = {isa = PBXBuildFile; fileRef = 020732F1C7B90937C104D17F /* ZekunGetNetworkTypeApi.m */; };
+		BBE1A9D8B47C1DC386A24658 /* ZekunGetScreenBrightnessTest.m in Sources */ = {isa = PBXBuildFile; fileRef = D3D53C5E14DC68F77CD160F2 /* ZekunGetScreenBrightnessTest.m */; };
+		C58EC2F87E20BA8A5496F704 /* ZekunGetSystemInfoTest.m in Sources */ = {isa = PBXBuildFile; fileRef = A1764A05E658C540B697D6E9 /* ZekunGetSystemInfoTest.m */; };
+		BFCB1756EEAA9F9EED6AB125 /* ZekunGyroscopeTest.m in Sources */ = {isa = PBXBuildFile; fileRef = EF19DB070CA64C391F2B3E98 /* ZekunGyroscopeTest.m */; };
+		C9F95C824A28FE9DEBBEB4F2 /* ZekunHideToastTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 42593ED75696DD6ABE5966F1 /* ZekunHideToastTest.m */; };
+		784A3DAF462471B6E672AFAC /* ZekunImageComponentTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 8AD29E87A729A3BCA1018AF5 /* ZekunImageComponentTest.m */; };
+		AC5853B6F15E27C15F3FD19F /* ZekunInputTest.m in Sources */ = {isa = PBXBuildFile; fileRef = BA3002C5841AB4AEE8217C74 /* ZekunInputTest.m */; };
+		F40CE383C4EC2CFA98CAF7F4 /* ZekunKillAppTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 4DFD8DC48CAD6C72F3942BC8 /* ZekunKillAppTest.m */; };
+		7B8024F7BF44BFCBCC5563CC /* ZekunLocationTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 1AD0CA4E3A2D86419905DA2C /* ZekunLocationTest.m */; };
+		4730E848FEF6A41BC8E3C215 /* ZekunMakeCallTest.m in Sources */ = {isa = PBXBuildFile; fileRef = BC80F08DE32A1E518C290F4C /* ZekunMakeCallTest.m */; };
+		B91EDD581B94019E8BC898BC /* ZekunMemoryWarningTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 3A2226B0348C056F3CB7FDC8 /* ZekunMemoryWarningTest.m */; };
+		9C904E2E9E5646B30AC12A7F /* ZekunMenuTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 8FB5AAD3157EE9E67EBDB33E /* ZekunMenuTest.m */; };
+		9F9C8B4C57BABB8D96714FC2 /* ZekunMessageAlertTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 4CF6EC8B15571AE50A0D468A /* ZekunMessageAlertTest.m */; };
+		B2FC6B014F1EE0FA44F336A9 /* ZekunMultipleTabTest.m in Sources */ = {isa = PBXBuildFile; fileRef = A0D42C4B4BF1A6DF10777CA6 /* ZekunMultipleTabTest.m */; };
+		AB132964C85B5321F11511A7 /* ZekunNavigationBarApiTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 5C3C68E92750D31673D078CA /* ZekunNavigationBarApiTest.m */; };
+		C99BD53B843935BE36A57BCD /* ZekunNetWorkTest.m in Sources */ = {isa = PBXBuildFile; fileRef = B69A499BC37C87C183F9EAF2 /* ZekunNetWorkTest.m */; };
+		1640E5854F01654861F27197 /* ZekunOnAppShowTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 7B660057DB7132809AEDA8C1 /* ZekunOnAppShowTest.m */; };
+		C8B6E94710D55528F77F6E20 /* ZekunOpenDocument.m in Sources */ = {isa = PBXBuildFile; fileRef = 5EB73D48CAB5FB84E4B32D65 /* ZekunOpenDocument.m */; };
+		C7D6CC08EB789A02933CFE4D /* ZekunPreviewImageTest.m in Sources */ = {isa = PBXBuildFile; fileRef = C558A7460027D61084A0B099 /* ZekunPreviewImageTest.m */; };
+		8556E82E4AE806E3FEE31C0C /* ZekunPullDownRefresh.m in Sources */ = {isa = PBXBuildFile; fileRef = F93B49BAE5658E3F28306053 /* ZekunPullDownRefresh.m */; };
+		839068B9DB0E230A56B072CD /* ZekunRefreshTest.m in Sources */ = {isa = PBXBuildFile; fileRef = DC08245B4333FCEDC516FE64 /* ZekunRefreshTest.m */; };
+		3F085F965025E4AEA58586BC /* ZekunRouterNavigateBackTest.m in Sources */ = {isa = PBXBuildFile; fileRef = CE5578C6E10E82F068770FFE /* ZekunRouterNavigateBackTest.m */; };
+		80202054A30E04223495B960 /* ZekunRouterNavigateToTest.m in Sources */ = {isa = PBXBuildFile; fileRef = E0BCEB1A43FEE622827E1044 /* ZekunRouterNavigateToTest.m */; };
+		6AE0B3FE8ED4573ABACCF5EE /* ZekunRouterRedirectToTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C277A162ECC62A6C925198E /* ZekunRouterRedirectToTest.m */; };
+		8D3C883548665CCA1A80353C /* ZekunRouterRelaunchTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 14BE636BC0AC2F6B5C3F3514 /* ZekunRouterRelaunchTest.m */; };
+		CE57B2FBF191E04E2992F8B6 /* ZekunRouterSwitchTabTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 12BE4949202F0F4D7B800B1A /* ZekunRouterSwitchTabTest.m */; };
+		F44C75DD4690F5FCC634F8ED /* ZekunSaveAlbumApiTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 18AC351C9257E492286DE139 /* ZekunSaveAlbumApiTest.m */; };
+		D8379402C53944B84F873F44 /* ZekunScrollViewTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 470D9BA509DB7ECC80BC1B8E /* ZekunScrollViewTest.m */; };
+		A883D1202A367A7A0AEEEAF5 /* ZekunScrollViewTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 763DE53D7D0A43D3A0974F85 /* ZekunScrollViewTests.m */; };
+		9FD52DC5A9112EAD5491E16C /* ZekunSetScreenBrightnessTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 68B3E73B3F362B5714AB36D2 /* ZekunSetScreenBrightnessTest.m */; };
+		1EEF83F5D12C516835CD75E4 /* ZekunShopFlowTest.m in Sources */ = {isa = PBXBuildFile; fileRef = B15428FC6716E7709301910F /* ZekunShopFlowTest.m */; };
+		84347D6393E1C7CDF67AFABA /* ZekunShowActionSheetTest.m in Sources */ = {isa = PBXBuildFile; fileRef = FDCCBC472F177A83D91CB097 /* ZekunShowActionSheetTest.m */; };
+		78C259F1552BD2FA4D937D2E /* ZekunShowAndHideLoadingTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 3943FAB679F1BEEA914E6103 /* ZekunShowAndHideLoadingTest.m */; };
+		9168D9C2554ED0BE670CE45D /* ZekunShowLoadingTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 63913C2C0ED108FD87F2ED43 /* ZekunShowLoadingTest.m */; };
+		BD08C7ABFE4F1798D4A8409A /* ZekunShowModalTest.m in Sources */ = {isa = PBXBuildFile; fileRef = C4B5F17A37B15B4EF2E24A2C /* ZekunShowModalTest.m */; };
+		30CD23C2F108B90D15FADEEC /* ZekunShowToastTest.m in Sources */ = {isa = PBXBuildFile; fileRef = FE924D3FE8D59D6EC0F67750 /* ZekunShowToastTest.m */; };
+		BAA68B535147AE207F188F29 /* ZekunSingleAppTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 54EC9D2B92D185D2FFD0355D /* ZekunSingleAppTest.m */; };
+		77DDE1A14145EBA7FB974A6A /* ZekunStorageTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D193F66A25330A4AF2A07EB /* ZekunStorageTest.m */; };
+		C6CA264DD4A0BFCD4D4BC35C /* ZekunTabBarTest.m in Sources */ = {isa = PBXBuildFile; fileRef = F468C38813360AF47C1801A4 /* ZekunTabBarTest.m */; };
+		F3F68EF3F44722B833049573 /* ZekunVibrateTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 0FA1BFD4A6800A08CE7FE851 /* ZekunVibrateTest.m */; };
+		40514AD1CEA8CD3D9326AD5B /* ZekunVideoTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 02FD001129AC05D512DAA97C /* ZekunVideoTest.m */; };
+		DF458C0CD73E6BE53C5E1ABF /* ZekunViewTest.m in Sources */ = {isa = PBXBuildFile; fileRef = CAF5F2571ED195460D2B7B82 /* ZekunViewTest.m */; };
+		2FA791692F268D480DEBA54D /* ZekunWebViewApiTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 2CCF6DAF31721FC088264CB4 /* ZekunWebViewApiTest.m */; };
+		DB249DB9D0FF833647E29581 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6B8D38C289BC3267B317C36E /* Assets.xcassets */; };
+		4B0806C30CCB777D9F13CEBA /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1505EF6AA29488BA44DD8933 /* LaunchScreen.storyboard */; };
+		1178028A773C8FD1FE4358FD /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = AECC914F5160BC44726379E6 /* InfoPlist.strings */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		882BE2DEFA082F02BB3199C1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C4E84759E262BBA1E5C75176 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B45572D9C8A06DFBC98463CD;
+			remoteInfo = ZekunDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D09F2FA56D24FA33D7D2E155 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "AppDelegate.h"; sourceTree = "<group>"; };
+		07B5FD382EFC536CA59C792B /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "AppDelegate.m"; sourceTree = "<group>"; };
+		6A56C80BF31B800A54BA543E /* PrefixHeader.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "PrefixHeader.pch"; sourceTree = "<group>"; };
+		059369F891702EE9A755FEA9 /* MinipDownloader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MinipDownloader.h"; sourceTree = "<group>"; };
+		4446C5026BFED756FF769E0F /* MinipDownloader.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "MinipDownloader.m"; sourceTree = "<group>"; };
+		6AA12D3ACA616A2D08785AE2 /* MinipLauncher.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MinipLauncher.h"; sourceTree = "<group>"; };
+		7AFA7CB481AD31A5A0DEBFEA /* MinipLauncher.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "MinipLauncher.m"; sourceTree = "<group>"; };
+		5A7092108E80351EE3B08C36 /* ZKBaseNavigationVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ZKBaseNavigationVC.h"; sourceTree = "<group>"; };
+		C90027CEF205ED3139A5B8EF /* ZKBaseNavigationVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZKBaseNavigationVC.m"; sourceTree = "<group>"; };
+		ED32F205EB8BC2402D455467 /* ZekunHostBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ZekunHostBridge.h"; sourceTree = "<group>"; };
+		240A97C33FD8896E3B9D0A7E /* ZekunHostBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunHostBridge.m"; sourceTree = "<group>"; };
+		1150C583B75C8D7220567959 /* ZekunMenuItems.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ZekunMenuItems.h"; sourceTree = "<group>"; };
+		3080B992243964911CB6E15E /* ZekunMenuItems.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunMenuItems.m"; sourceTree = "<group>"; };
+		6B834DB4D942CFAEDD31B509 /* AppConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "AppConfig.h"; sourceTree = "<group>"; };
+		F34E07815CCB12BFF7C9E450 /* AppConfig.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "AppConfig.m"; sourceTree = "<group>"; };
+		EF36417675841B243B5DF7F1 /* IndexVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "IndexVC.h"; sourceTree = "<group>"; };
+		65753B3AD757704834FFD24A /* IndexVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "IndexVC.m"; sourceTree = "<group>"; };
+		8662208BAC86012702E08060 /* AccessTokenAPI.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "AccessTokenAPI.h"; sourceTree = "<group>"; };
+		9021253DE9E3F99F42AD2DEF /* AccessTokenAPI.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "AccessTokenAPI.m"; sourceTree = "<group>"; };
+		3B8E653D884B82F5E961093A /* DeveloperLogin.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "DeveloperLogin.h"; sourceTree = "<group>"; };
+		BDC05D197C5955382FA47B1F /* DeveloperLogin.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "DeveloperLogin.m"; sourceTree = "<group>"; };
+		1ED84BB23465C23B8EF3F82D /* MinipAPI.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MinipAPI.h"; sourceTree = "<group>"; };
+		219E3A719829F95894CA406F /* MinipAPI.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "MinipAPI.m"; sourceTree = "<group>"; };
+		10CABFBEDF829C7C54708A48 /* MinipInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MinipInfo.h"; sourceTree = "<group>"; };
+		76F9DCB7324E8FCD655FB597 /* MinipInfo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "MinipInfo.m"; sourceTree = "<group>"; };
+		5B0975263131D19A985247EB /* ObsProxyAPI.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ObsProxyAPI.h"; sourceTree = "<group>"; };
+		580C1287737009200AE30609 /* ObsProxyAPI.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ObsProxyAPI.m"; sourceTree = "<group>"; };
+		95E4734341022693192BB990 /* MinipCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MinipCell.h"; sourceTree = "<group>"; };
+		675D49B31F6A7ACEF745E96D /* MinipCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "MinipCell.m"; sourceTree = "<group>"; };
+		BDEE2879FBEC48459B3A03AD /* MinipListDataSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MinipListDataSource.h"; sourceTree = "<group>"; };
+		14A74BB917298998EF48D071 /* MinipListDataSource.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "MinipListDataSource.m"; sourceTree = "<group>"; };
+		4715AD8BEC58F1A1520F2CBA /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "main.m"; sourceTree = "<group>"; };
+		FDDEB15A2F7B5584613E0E55 /* RunningVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "RunningVC.h"; sourceTree = "<group>"; };
+		B3D458DA4792B1B397E78227 /* RunningVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "RunningVC.m"; sourceTree = "<group>"; };
+		65657644EF5434ACC7283EC7 /* RunningCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "RunningCell.h"; sourceTree = "<group>"; };
+		2627136696F2842EEDA6AADE /* RunningCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "RunningCell.m"; sourceTree = "<group>"; };
+		58E545FA1616690E418920B2 /* RunningDataSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "RunningDataSource.h"; sourceTree = "<group>"; };
+		D1BEC8F1293B258821D3F623 /* RunningDataSource.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "RunningDataSource.m"; sourceTree = "<group>"; };
+		1B87B8C97161C07E12B1F7ED /* SettingVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "SettingVC.h"; sourceTree = "<group>"; };
+		FA243B3C26E277C1A8F72A03 /* SettingVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "SettingVC.m"; sourceTree = "<group>"; };
+		FB3BBD7152A850C3F2E03F43 /* EventReporter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EventReporter.h"; sourceTree = "<group>"; };
+		924E9D4B923979A386569C3B /* EventReporter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EventReporter.m"; sourceTree = "<group>"; };
+		FAAAB190B13DFECDBB5941E3 /* PerformanceReport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "PerformanceReport.h"; sourceTree = "<group>"; };
+		69B18400D0DB4658931052F2 /* PerformanceReport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "PerformanceReport.m"; sourceTree = "<group>"; };
+		A54A1200D51F3F4E4F8EB56E /* SandboxPaths.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "SandboxPaths.h"; sourceTree = "<group>"; };
+		B5E01BBC14B1A8C9BBED353D /* SandboxPaths.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "SandboxPaths.m"; sourceTree = "<group>"; };
+		4CB8F4A76AECEFE592230BFD /* UIColor+Hex.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "UIColor+Hex.h"; sourceTree = "<group>"; };
+		C9ACCBF5C54811B43F601404 /* UIColor+Hex.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "UIColor+Hex.m"; sourceTree = "<group>"; };
+		600F94AED9F707D83FDC5013 /* XCTestCase+Zekun.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "XCTestCase+Zekun.h"; sourceTree = "<group>"; };
+		EB61775CAEEFB7E62EB98B51 /* XCTestCase+Zekun.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "XCTestCase+Zekun.m"; sourceTree = "<group>"; };
+		CB09898A366EDCDAA4C2714F /* ZKUITestUtils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ZKUITestUtils.h"; sourceTree = "<group>"; };
+		00AF367DE8F670D9331BBEC2 /* ZKUITestUtils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZKUITestUtils.m"; sourceTree = "<group>"; };
+		679405FF04D603B645E7CAB0 /* ZekunBScanCode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunBScanCode.m"; sourceTree = "<group>"; };
+		BC8ADF31D08A0F9B349C2286 /* ZekunBackgroundTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunBackgroundTest.m"; sourceTree = "<group>"; };
+		A972A2BB02C21EC25B076799 /* ZekunCamera.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunCamera.m"; sourceTree = "<group>"; };
+		1D96A5629774A5A84F6D59D0 /* ZekunCanIUse.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunCanIUse.m"; sourceTree = "<group>"; };
+		8F8A265898A030C42F85BEB2 /* ZekunChooseContactTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunChooseContactTest.m"; sourceTree = "<group>"; };
+		D6C4FD89AE2503033BD2540E /* ZekunChooseImageApiTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunChooseImageApiTest.m"; sourceTree = "<group>"; };
+		2AE544635CC8EE856977CD1F /* ZekunCompressImageTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunCompressImageTest.m"; sourceTree = "<group>"; };
+		71A2A935FA0E3DA3B0E1C392 /* ZekunCoverImageTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunCoverImageTest.m"; sourceTree = "<group>"; };
+		79421310721079E72A000AAB /* ZekunCoverViewTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunCoverViewTest.m"; sourceTree = "<group>"; };
+		9A6158202393E0F317ABEF56 /* ZekunDeleteApp.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunDeleteApp.m"; sourceTree = "<group>"; };
+		FC53AEAF703E94EC2F34B133 /* ZekunExitAppTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunExitAppTest.m"; sourceTree = "<group>"; };
+		18FC1936CB123DCF7E5879AD /* ZekunFileApiTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunFileApiTest.m"; sourceTree = "<group>"; };
+		DB5670ED7DB6E44CA1EE0CC6 /* ZekunGetBatteryInfoTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunGetBatteryInfoTest.m"; sourceTree = "<group>"; };
+		BD44F041283FCBCF0652F629 /* ZekunGetImageInfoApiTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunGetImageInfoApiTest.m"; sourceTree = "<group>"; };
+		C98C5986EDA0AD1EB7012BB1 /* ZekunGetMenuRectApiTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunGetMenuRectApiTest.m"; sourceTree = "<group>"; };
+		020732F1C7B90937C104D17F /* ZekunGetNetworkTypeApi.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunGetNetworkTypeApi.m"; sourceTree = "<group>"; };
+		D3D53C5E14DC68F77CD160F2 /* ZekunGetScreenBrightnessTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunGetScreenBrightnessTest.m"; sourceTree = "<group>"; };
+		A1764A05E658C540B697D6E9 /* ZekunGetSystemInfoTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunGetSystemInfoTest.m"; sourceTree = "<group>"; };
+		EF19DB070CA64C391F2B3E98 /* ZekunGyroscopeTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunGyroscopeTest.m"; sourceTree = "<group>"; };
+		42593ED75696DD6ABE5966F1 /* ZekunHideToastTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunHideToastTest.m"; sourceTree = "<group>"; };
+		8AD29E87A729A3BCA1018AF5 /* ZekunImageComponentTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunImageComponentTest.m"; sourceTree = "<group>"; };
+		BA3002C5841AB4AEE8217C74 /* ZekunInputTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunInputTest.m"; sourceTree = "<group>"; };
+		4DFD8DC48CAD6C72F3942BC8 /* ZekunKillAppTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunKillAppTest.m"; sourceTree = "<group>"; };
+		1AD0CA4E3A2D86419905DA2C /* ZekunLocationTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunLocationTest.m"; sourceTree = "<group>"; };
+		BC80F08DE32A1E518C290F4C /* ZekunMakeCallTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunMakeCallTest.m"; sourceTree = "<group>"; };
+		3A2226B0348C056F3CB7FDC8 /* ZekunMemoryWarningTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunMemoryWarningTest.m"; sourceTree = "<group>"; };
+		8FB5AAD3157EE9E67EBDB33E /* ZekunMenuTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunMenuTest.m"; sourceTree = "<group>"; };
+		4CF6EC8B15571AE50A0D468A /* ZekunMessageAlertTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunMessageAlertTest.m"; sourceTree = "<group>"; };
+		A0D42C4B4BF1A6DF10777CA6 /* ZekunMultipleTabTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunMultipleTabTest.m"; sourceTree = "<group>"; };
+		5C3C68E92750D31673D078CA /* ZekunNavigationBarApiTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunNavigationBarApiTest.m"; sourceTree = "<group>"; };
+		B69A499BC37C87C183F9EAF2 /* ZekunNetWorkTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunNetWorkTest.m"; sourceTree = "<group>"; };
+		7B660057DB7132809AEDA8C1 /* ZekunOnAppShowTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunOnAppShowTest.m"; sourceTree = "<group>"; };
+		5EB73D48CAB5FB84E4B32D65 /* ZekunOpenDocument.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunOpenDocument.m"; sourceTree = "<group>"; };
+		C558A7460027D61084A0B099 /* ZekunPreviewImageTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunPreviewImageTest.m"; sourceTree = "<group>"; };
+		F93B49BAE5658E3F28306053 /* ZekunPullDownRefresh.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunPullDownRefresh.m"; sourceTree = "<group>"; };
+		DC08245B4333FCEDC516FE64 /* ZekunRefreshTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunRefreshTest.m"; sourceTree = "<group>"; };
+		CE5578C6E10E82F068770FFE /* ZekunRouterNavigateBackTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunRouterNavigateBackTest.m"; sourceTree = "<group>"; };
+		E0BCEB1A43FEE622827E1044 /* ZekunRouterNavigateToTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunRouterNavigateToTest.m"; sourceTree = "<group>"; };
+		8C277A162ECC62A6C925198E /* ZekunRouterRedirectToTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunRouterRedirectToTest.m"; sourceTree = "<group>"; };
+		14BE636BC0AC2F6B5C3F3514 /* ZekunRouterRelaunchTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunRouterRelaunchTest.m"; sourceTree = "<group>"; };
+		12BE4949202F0F4D7B800B1A /* ZekunRouterSwitchTabTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunRouterSwitchTabTest.m"; sourceTree = "<group>"; };
+		18AC351C9257E492286DE139 /* ZekunSaveAlbumApiTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunSaveAlbumApiTest.m"; sourceTree = "<group>"; };
+		470D9BA509DB7ECC80BC1B8E /* ZekunScrollViewTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunScrollViewTest.m"; sourceTree = "<group>"; };
+		763DE53D7D0A43D3A0974F85 /* ZekunScrollViewTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunScrollViewTests.m"; sourceTree = "<group>"; };
+		68B3E73B3F362B5714AB36D2 /* ZekunSetScreenBrightnessTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunSetScreenBrightnessTest.m"; sourceTree = "<group>"; };
+		B15428FC6716E7709301910F /* ZekunShopFlowTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunShopFlowTest.m"; sourceTree = "<group>"; };
+		FDCCBC472F177A83D91CB097 /* ZekunShowActionSheetTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunShowActionSheetTest.m"; sourceTree = "<group>"; };
+		3943FAB679F1BEEA914E6103 /* ZekunShowAndHideLoadingTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunShowAndHideLoadingTest.m"; sourceTree = "<group>"; };
+		63913C2C0ED108FD87F2ED43 /* ZekunShowLoadingTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunShowLoadingTest.m"; sourceTree = "<group>"; };
+		C4B5F17A37B15B4EF2E24A2C /* ZekunShowModalTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunShowModalTest.m"; sourceTree = "<group>"; };
+		FE924D3FE8D59D6EC0F67750 /* ZekunShowToastTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunShowToastTest.m"; sourceTree = "<group>"; };
+		54EC9D2B92D185D2FFD0355D /* ZekunSingleAppTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunSingleAppTest.m"; sourceTree = "<group>"; };
+		1D193F66A25330A4AF2A07EB /* ZekunStorageTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunStorageTest.m"; sourceTree = "<group>"; };
+		F468C38813360AF47C1801A4 /* ZekunTabBarTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunTabBarTest.m"; sourceTree = "<group>"; };
+		0FA1BFD4A6800A08CE7FE851 /* ZekunVibrateTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunVibrateTest.m"; sourceTree = "<group>"; };
+		02FD001129AC05D512DAA97C /* ZekunVideoTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunVideoTest.m"; sourceTree = "<group>"; };
+		CAF5F2571ED195460D2B7B82 /* ZekunViewTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunViewTest.m"; sourceTree = "<group>"; };
+		2CCF6DAF31721FC088264CB4 /* ZekunWebViewApiTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "ZekunWebViewApiTest.m"; sourceTree = "<group>"; };
+		DCC6DDAD5BEC6378ECE49CA5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6B8D38C289BC3267B317C36E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1505EF6AA29488BA44DD8933 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		BD912782ED03E1CA19801BC7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		30E619BE92A614719F847E8E /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		6D1407B0B8EE9ADEC6CC9E4C /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		BEC01A0C0478647FE8592B92 /* ZekunDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ZekunDemo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		142331122488089480E410B8 /* ZekunDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ZekunDemoUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9D212DEF5F09ED25262C9F04 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A38A4FD7E2D5D35E45A958F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E9D381B24CFA180644B73A1F /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				DCC6DDAD5BEC6378ECE49CA5 /* Info.plist */,
+				6B8D38C289BC3267B317C36E /* Assets.xcassets */,
+				1505EF6AA29488BA44DD8933 /* LaunchScreen.storyboard */,
+				AECC914F5160BC44726379E6 /* InfoPlist.strings */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		A367A57591C2F606DCC4217B /* AccentColor.colorset */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "AccentColor.colorset";
+			sourceTree = "<group>";
+		};
+		7E6AD836D7D7B09A20A7D194 /* AppIcon.appiconset */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "AppIcon.appiconset";
+			sourceTree = "<group>";
+		};
+		DDED0CFFE5BC87727D43B62C /* desktop.imageset */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "desktop.imageset";
+			sourceTree = "<group>";
+		};
+		060643DC98B842BD509EF489 /* history.imageset */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "history.imageset";
+			sourceTree = "<group>";
+		};
+		C8BFF4A6B1FEF5CCEBB27B2A /* scan.imageset */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "scan.imageset";
+			sourceTree = "<group>";
+		};
+		5005BB300C2D075AA9B79CD5 /* Assets.xcassets */ = {
+			isa = PBXGroup;
+			children = (
+				A367A57591C2F606DCC4217B /* AccentColor.colorset */,
+				7E6AD836D7D7B09A20A7D194 /* AppIcon.appiconset */,
+				DDED0CFFE5BC87727D43B62C /* desktop.imageset */,
+				060643DC98B842BD509EF489 /* history.imageset */,
+				C8BFF4A6B1FEF5CCEBB27B2A /* scan.imageset */,
+			);
+			path = "Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		F4B958F19C09C8247605770A /* Base.lproj */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "Base.lproj";
+			sourceTree = "<group>";
+		};
+		8B5787187F33233220568F11 /* menu */ = {
+			isa = PBXGroup;
+			children = (
+				1150C583B75C8D7220567959 /* ZekunMenuItems.h */,
+				3080B992243964911CB6E15E /* ZekunMenuItems.m */,
+			);
+			path = "menu";
+			sourceTree = "<group>";
+		};
+		619CA849ADC349A3C43C1A8B /* common */ = {
+			isa = PBXGroup;
+			children = (
+				059369F891702EE9A755FEA9 /* MinipDownloader.h */,
+				4446C5026BFED756FF769E0F /* MinipDownloader.m */,
+				6AA12D3ACA616A2D08785AE2 /* MinipLauncher.h */,
+				7AFA7CB481AD31A5A0DEBFEA /* MinipLauncher.m */,
+				ED32F205EB8BC2402D455467 /* ZekunHostBridge.h */,
+				240A97C33FD8896E3B9D0A7E /* ZekunHostBridge.m */,
+				5A7092108E80351EE3B08C36 /* ZKBaseNavigationVC.h */,
+				C90027CEF205ED3139A5B8EF /* ZKBaseNavigationVC.m */,
+				8B5787187F33233220568F11 /* menu */,
+			);
+			path = "common";
+			sourceTree = "<group>";
+		};
+		6918441F9884E94C00CCB150 /* config */ = {
+			isa = PBXGroup;
+			children = (
+				6B834DB4D942CFAEDD31B509 /* AppConfig.h */,
+				F34E07815CCB12BFF7C9E450 /* AppConfig.m */,
+			);
+			path = "config";
+			sourceTree = "<group>";
+		};
+		3979B4ED1C058A25B2D402FE /* en.lproj */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "en.lproj";
+			sourceTree = "<group>";
+		};
+		142DAF8522E533379B800313 /* cloud */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "cloud";
+			sourceTree = "<group>";
+		};
+		899A79A4D82F358965C75A84 /* model */ = {
+			isa = PBXGroup;
+			children = (
+				8662208BAC86012702E08060 /* AccessTokenAPI.h */,
+				9021253DE9E3F99F42AD2DEF /* AccessTokenAPI.m */,
+				3B8E653D884B82F5E961093A /* DeveloperLogin.h */,
+				BDC05D197C5955382FA47B1F /* DeveloperLogin.m */,
+				1ED84BB23465C23B8EF3F82D /* MinipAPI.h */,
+				219E3A719829F95894CA406F /* MinipAPI.m */,
+				10CABFBEDF829C7C54708A48 /* MinipInfo.h */,
+				76F9DCB7324E8FCD655FB597 /* MinipInfo.m */,
+				5B0975263131D19A985247EB /* ObsProxyAPI.h */,
+				580C1287737009200AE30609 /* ObsProxyAPI.m */,
+				142DAF8522E533379B800313 /* cloud */,
+			);
+			path = "model";
+			sourceTree = "<group>";
+		};
+		A89179826260C3EEAC133F4D /* view */ = {
+			isa = PBXGroup;
+			children = (
+				95E4734341022693192BB990 /* MinipCell.h */,
+				675D49B31F6A7ACEF745E96D /* MinipCell.m */,
+				BDEE2879FBEC48459B3A03AD /* MinipListDataSource.h */,
+				14A74BB917298998EF48D071 /* MinipListDataSource.m */,
+			);
+			path = "view";
+			sourceTree = "<group>";
+		};
+		944CA8252AA1EB20E8AAEA65 /* index */ = {
+			isa = PBXGroup;
+			children = (
+				EF36417675841B243B5DF7F1 /* IndexVC.h */,
+				65753B3AD757704834FFD24A /* IndexVC.m */,
+				899A79A4D82F358965C75A84 /* model */,
+				A89179826260C3EEAC133F4D /* view */,
+			);
+			path = "index";
+			sourceTree = "<group>";
+		};
+		3FCF9EBC02F2D59E621FAC29 /* view */ = {
+			isa = PBXGroup;
+			children = (
+				65657644EF5434ACC7283EC7 /* RunningCell.h */,
+				2627136696F2842EEDA6AADE /* RunningCell.m */,
+				58E545FA1616690E418920B2 /* RunningDataSource.h */,
+				D1BEC8F1293B258821D3F623 /* RunningDataSource.m */,
+			);
+			path = "view";
+			sourceTree = "<group>";
+		};
+		161B38C8777043BF5DE7063D /* running */ = {
+			isa = PBXGroup;
+			children = (
+				FDDEB15A2F7B5584613E0E55 /* RunningVC.h */,
+				B3D458DA4792B1B397E78227 /* RunningVC.m */,
+				3FCF9EBC02F2D59E621FAC29 /* view */,
+			);
+			path = "running";
+			sourceTree = "<group>";
+		};
+		599A8965D4A9E4E483AAE6D5 /* setting */ = {
+			isa = PBXGroup;
+			children = (
+				1B87B8C97161C07E12B1F7ED /* SettingVC.h */,
+				FA243B3C26E277C1A8F72A03 /* SettingVC.m */,
+			);
+			path = "setting";
+			sourceTree = "<group>";
+		};
+		40769D28F65B71654D05EDA8 /* utils */ = {
+			isa = PBXGroup;
+			children = (
+				FB3BBD7152A850C3F2E03F43 /* EventReporter.h */,
+				924E9D4B923979A386569C3B /* EventReporter.m */,
+				FAAAB190B13DFECDBB5941E3 /* PerformanceReport.h */,
+				69B18400D0DB4658931052F2 /* PerformanceReport.m */,
+				A54A1200D51F3F4E4F8EB56E /* SandboxPaths.h */,
+				B5E01BBC14B1A8C9BBED353D /* SandboxPaths.m */,
+				4CB8F4A76AECEFE592230BFD /* UIColor+Hex.h */,
+				C9ACCBF5C54811B43F601404 /* UIColor+Hex.m */,
+			);
+			path = "utils";
+			sourceTree = "<group>";
+		};
+		42519B70180819EC0947554A /* zh-Hans.lproj */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "zh-Hans.lproj";
+			sourceTree = "<group>";
+		};
+		E15740387F5949D237500962 /* ZekunDemo */ = {
+			isa = PBXGroup;
+			children = (
+				D09F2FA56D24FA33D7D2E155 /* AppDelegate.h */,
+				07B5FD382EFC536CA59C792B /* AppDelegate.m */,
+				4715AD8BEC58F1A1520F2CBA /* main.m */,
+				6A56C80BF31B800A54BA543E /* PrefixHeader.pch */,
+				5005BB300C2D075AA9B79CD5 /* Assets.xcassets */,
+				F4B958F19C09C8247605770A /* Base.lproj */,
+				619CA849ADC349A3C43C1A8B /* common */,
+				6918441F9884E94C00CCB150 /* config */,
+				3979B4ED1C058A25B2D402FE /* en.lproj */,
+				944CA8252AA1EB20E8AAEA65 /* index */,
+				161B38C8777043BF5DE7063D /* running */,
+				599A8965D4A9E4E483AAE6D5 /* setting */,
+				40769D28F65B71654D05EDA8 /* utils */,
+				42519B70180819EC0947554A /* zh-Hans.lproj */,
+				E9D381B24CFA180644B73A1F /* Supporting Files */,
+			);
+			path = "ZekunDemo";
+			sourceTree = "<group>";
+		};
+		C32DF5DD6A1FC6C2CA83A8B7 /* ZekunDemoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				600F94AED9F707D83FDC5013 /* XCTestCase+Zekun.h */,
+				EB61775CAEEFB7E62EB98B51 /* XCTestCase+Zekun.m */,
+				BC8ADF31D08A0F9B349C2286 /* ZekunBackgroundTest.m */,
+				679405FF04D603B645E7CAB0 /* ZekunBScanCode.m */,
+				A972A2BB02C21EC25B076799 /* ZekunCamera.m */,
+				1D96A5629774A5A84F6D59D0 /* ZekunCanIUse.m */,
+				8F8A265898A030C42F85BEB2 /* ZekunChooseContactTest.m */,
+				D6C4FD89AE2503033BD2540E /* ZekunChooseImageApiTest.m */,
+				2AE544635CC8EE856977CD1F /* ZekunCompressImageTest.m */,
+				71A2A935FA0E3DA3B0E1C392 /* ZekunCoverImageTest.m */,
+				79421310721079E72A000AAB /* ZekunCoverViewTest.m */,
+				9A6158202393E0F317ABEF56 /* ZekunDeleteApp.m */,
+				FC53AEAF703E94EC2F34B133 /* ZekunExitAppTest.m */,
+				18FC1936CB123DCF7E5879AD /* ZekunFileApiTest.m */,
+				DB5670ED7DB6E44CA1EE0CC6 /* ZekunGetBatteryInfoTest.m */,
+				BD44F041283FCBCF0652F629 /* ZekunGetImageInfoApiTest.m */,
+				C98C5986EDA0AD1EB7012BB1 /* ZekunGetMenuRectApiTest.m */,
+				020732F1C7B90937C104D17F /* ZekunGetNetworkTypeApi.m */,
+				D3D53C5E14DC68F77CD160F2 /* ZekunGetScreenBrightnessTest.m */,
+				A1764A05E658C540B697D6E9 /* ZekunGetSystemInfoTest.m */,
+				EF19DB070CA64C391F2B3E98 /* ZekunGyroscopeTest.m */,
+				42593ED75696DD6ABE5966F1 /* ZekunHideToastTest.m */,
+				8AD29E87A729A3BCA1018AF5 /* ZekunImageComponentTest.m */,
+				BA3002C5841AB4AEE8217C74 /* ZekunInputTest.m */,
+				4DFD8DC48CAD6C72F3942BC8 /* ZekunKillAppTest.m */,
+				1AD0CA4E3A2D86419905DA2C /* ZekunLocationTest.m */,
+				BC80F08DE32A1E518C290F4C /* ZekunMakeCallTest.m */,
+				3A2226B0348C056F3CB7FDC8 /* ZekunMemoryWarningTest.m */,
+				8FB5AAD3157EE9E67EBDB33E /* ZekunMenuTest.m */,
+				4CF6EC8B15571AE50A0D468A /* ZekunMessageAlertTest.m */,
+				A0D42C4B4BF1A6DF10777CA6 /* ZekunMultipleTabTest.m */,
+				5C3C68E92750D31673D078CA /* ZekunNavigationBarApiTest.m */,
+				B69A499BC37C87C183F9EAF2 /* ZekunNetWorkTest.m */,
+				7B660057DB7132809AEDA8C1 /* ZekunOnAppShowTest.m */,
+				5EB73D48CAB5FB84E4B32D65 /* ZekunOpenDocument.m */,
+				C558A7460027D61084A0B099 /* ZekunPreviewImageTest.m */,
+				F93B49BAE5658E3F28306053 /* ZekunPullDownRefresh.m */,
+				DC08245B4333FCEDC516FE64 /* ZekunRefreshTest.m */,
+				CE5578C6E10E82F068770FFE /* ZekunRouterNavigateBackTest.m */,
+				E0BCEB1A43FEE622827E1044 /* ZekunRouterNavigateToTest.m */,
+				8C277A162ECC62A6C925198E /* ZekunRouterRedirectToTest.m */,
+				14BE636BC0AC2F6B5C3F3514 /* ZekunRouterRelaunchTest.m */,
+				12BE4949202F0F4D7B800B1A /* ZekunRouterSwitchTabTest.m */,
+				18AC351C9257E492286DE139 /* ZekunSaveAlbumApiTest.m */,
+				470D9BA509DB7ECC80BC1B8E /* ZekunScrollViewTest.m */,
+				763DE53D7D0A43D3A0974F85 /* ZekunScrollViewTests.m */,
+				68B3E73B3F362B5714AB36D2 /* ZekunSetScreenBrightnessTest.m */,
+				B15428FC6716E7709301910F /* ZekunShopFlowTest.m */,
+				FDCCBC472F177A83D91CB097 /* ZekunShowActionSheetTest.m */,
+				3943FAB679F1BEEA914E6103 /* ZekunShowAndHideLoadingTest.m */,
+				63913C2C0ED108FD87F2ED43 /* ZekunShowLoadingTest.m */,
+				C4B5F17A37B15B4EF2E24A2C /* ZekunShowModalTest.m */,
+				FE924D3FE8D59D6EC0F67750 /* ZekunShowToastTest.m */,
+				54EC9D2B92D185D2FFD0355D /* ZekunSingleAppTest.m */,
+				1D193F66A25330A4AF2A07EB /* ZekunStorageTest.m */,
+				F468C38813360AF47C1801A4 /* ZekunTabBarTest.m */,
+				0FA1BFD4A6800A08CE7FE851 /* ZekunVibrateTest.m */,
+				02FD001129AC05D512DAA97C /* ZekunVideoTest.m */,
+				CAF5F2571ED195460D2B7B82 /* ZekunViewTest.m */,
+				2CCF6DAF31721FC088264CB4 /* ZekunWebViewApiTest.m */,
+				CB09898A366EDCDAA4C2714F /* ZKUITestUtils.h */,
+				00AF367DE8F670D9331BBEC2 /* ZKUITestUtils.m */,
+			);
+			path = "ZekunDemoUITests";
+			sourceTree = "<group>";
+		};
+		44318F2AD121849F95701083 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BEC01A0C0478647FE8592B92 /* ZekunDemo.app */,
+				142331122488089480E410B8 /* ZekunDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1148C08D149AF10AB25ED73E = {
+			isa = PBXGroup;
+			children = (
+				E15740387F5949D237500962 /* ZekunDemo */,
+				C32DF5DD6A1FC6C2CA83A8B7 /* ZekunDemoUITests */,
+				44318F2AD121849F95701083 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B45572D9C8A06DFBC98463CD /* ZekunDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 01550E6205DDA8780F614917 /* Build configuration list for PBXNativeTarget "ZekunDemo" */;
+			buildPhases = (
+				C5538FA86D0088C57E3F98B3 /* [CP] Check Pods Manifest.lock */,
+				3108ED733CD1611ADFBB5BA0 /* Sources */,
+				9D212DEF5F09ED25262C9F04 /* Frameworks */,
+				EE2FBADF864DBA09A77B3A24 /* Resources */,
+				ADCCAA9671D75B1F2BFFF304 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZekunDemo;
+			productName = ZekunDemo;
+			productReference = BEC01A0C0478647FE8592B92 /* ZekunDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		07794CF3D1144B2CFFD11DC7 /* ZekunDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 325270E6AD13AEDA4CD0FBC0 /* Build configuration list for PBXNativeTarget "ZekunDemoUITests" */;
+			buildPhases = (
+				F14B67778C0D14C8E63A64C5 /* Sources */,
+				4A38A4FD7E2D5D35E45A958F /* Frameworks */,
+				B23B772C97598927B64509D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6DA549BBBE1ADDA14648157C /* PBXTargetDependency */,
+			);
+			name = ZekunDemoUITests;
+			productName = ZekunDemoUITests;
+			productReference = 142331122488089480E410B8 /* ZekunDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C4E84759E262BBA1E5C75176 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1400;
+				TargetAttributes = {
+					B45572D9C8A06DFBC98463CD = {
+						CreatedOnToolsVersion = 14.0;
+					};
+					07794CF3D1144B2CFFD11DC7 = {
+						CreatedOnToolsVersion = 14.0;
+						TestTargetID = B45572D9C8A06DFBC98463CD;
+					};
+				};
+			};
+			buildConfigurationList = CAD7EA7B6D977D53E8BED68E /* Build configuration list for PBXProject "ZekunKit" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 1148C08D149AF10AB25ED73E;
+			productRefGroup = 44318F2AD121849F95701083 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B45572D9C8A06DFBC98463CD /* ZekunDemo */,
+				07794CF3D1144B2CFFD11DC7 /* ZekunDemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE2FBADF864DBA09A77B3A24 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB249DB9D0FF833647E29581 /* Assets.xcassets in Resources */,
+				4B0806C30CCB777D9F13CEBA /* LaunchScreen.storyboard in Resources */,
+				1178028A773C8FD1FE4358FD /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B23B772C97598927B64509D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		C5538FA86D0088C57E3F98B3 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ZekunDemo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install'.\" >&2\n    exit 1\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		ADCCAA9671D75B1F2BFFF304 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ZekunDemo/Pods-ZekunDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ZekunDemo/Pods-ZekunDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ZekunDemo/Pods-ZekunDemo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3108ED733CD1611ADFBB5BA0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5915EB876EC11C7F464F5397 /* AppDelegate.m in Sources */,
+				8EF396ADA0C1A6CA6E498D97 /* MinipDownloader.m in Sources */,
+				3AD45B101E6E07C96C61F7AC /* MinipLauncher.m in Sources */,
+				3177CD93E2D959F45BD88775 /* ZKBaseNavigationVC.m in Sources */,
+				245EB66D8AA6AEC62AB9EBAA /* ZekunHostBridge.m in Sources */,
+				EC01CCDA4EF61431E7DAB7D3 /* ZekunMenuItems.m in Sources */,
+				88D3AA6DF203DADAC88AF9BB /* AppConfig.m in Sources */,
+				406C3EFF5AA733AD0E5B112B /* IndexVC.m in Sources */,
+				92068752AE59324488765432 /* AccessTokenAPI.m in Sources */,
+				4D0CF5AC62A0A39360B32155 /* DeveloperLogin.m in Sources */,
+				E4533AFE484AC77EEF2BF48E /* MinipAPI.m in Sources */,
+				9B2838C2D686679C921B1ED6 /* MinipInfo.m in Sources */,
+				14B4B32C50CABC5EDF5E128A /* ObsProxyAPI.m in Sources */,
+				C0F39D96400B250949FB1469 /* MinipCell.m in Sources */,
+				18FE6FC5E5E384BAB9686726 /* MinipListDataSource.m in Sources */,
+				508E765BF0554FC5C8AF6120 /* main.m in Sources */,
+				4EC640B0E0E89F0C4410EB84 /* RunningVC.m in Sources */,
+				9968891555AAEEF4B9438DEF /* RunningCell.m in Sources */,
+				0AE6AEEFE13EFBF910D65687 /* RunningDataSource.m in Sources */,
+				B0534F5EBD958134105F39AE /* SettingVC.m in Sources */,
+				8C14088255F16740DAE43006 /* EventReporter.m in Sources */,
+				75BD119C058FC125832A17AE /* PerformanceReport.m in Sources */,
+				8B6049410A4A5E547EE1391D /* SandboxPaths.m in Sources */,
+				3A86AC3C2DD5FB270B170057 /* UIColor+Hex.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F14B67778C0D14C8E63A64C5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29AAD0C035EAD240CA60C6FF /* XCTestCase+Zekun.m in Sources */,
+				DEEF94D9D2929D6D1A8EE58F /* ZKUITestUtils.m in Sources */,
+				DFA3F141375DE19AB9D85F4D /* ZekunBScanCode.m in Sources */,
+				9041986D8A093B2037B9A92D /* ZekunBackgroundTest.m in Sources */,
+				3AD5F3A7B56975571193439B /* ZekunCamera.m in Sources */,
+				B3320BC171868896A7BA2E43 /* ZekunCanIUse.m in Sources */,
+				DE5B6D4C6121EC34604179C7 /* ZekunChooseContactTest.m in Sources */,
+				4DD0932E16DB03AB161E657E /* ZekunChooseImageApiTest.m in Sources */,
+				CE5018A2553D775FA1EF5878 /* ZekunCompressImageTest.m in Sources */,
+				33C7BCA3BCEF8931BCBC365F /* ZekunCoverImageTest.m in Sources */,
+				B82E8A9DD6D6D3AA8C7FEE6A /* ZekunCoverViewTest.m in Sources */,
+				0B80C36DEE581D058C7E53B1 /* ZekunDeleteApp.m in Sources */,
+				361FF387DE66735BE630507B /* ZekunExitAppTest.m in Sources */,
+				D027B58CA7C6DD8ACA90A155 /* ZekunFileApiTest.m in Sources */,
+				A353D40CF55540A9B13481A3 /* ZekunGetBatteryInfoTest.m in Sources */,
+				0A6870AF79FDF8336DE50C94 /* ZekunGetImageInfoApiTest.m in Sources */,
+				80AD63E1A4A76EDBCDD83F17 /* ZekunGetMenuRectApiTest.m in Sources */,
+				B6FDEF0F95F3537DE0D915CF /* ZekunGetNetworkTypeApi.m in Sources */,
+				BBE1A9D8B47C1DC386A24658 /* ZekunGetScreenBrightnessTest.m in Sources */,
+				C58EC2F87E20BA8A5496F704 /* ZekunGetSystemInfoTest.m in Sources */,
+				BFCB1756EEAA9F9EED6AB125 /* ZekunGyroscopeTest.m in Sources */,
+				C9F95C824A28FE9DEBBEB4F2 /* ZekunHideToastTest.m in Sources */,
+				784A3DAF462471B6E672AFAC /* ZekunImageComponentTest.m in Sources */,
+				AC5853B6F15E27C15F3FD19F /* ZekunInputTest.m in Sources */,
+				F40CE383C4EC2CFA98CAF7F4 /* ZekunKillAppTest.m in Sources */,
+				7B8024F7BF44BFCBCC5563CC /* ZekunLocationTest.m in Sources */,
+				4730E848FEF6A41BC8E3C215 /* ZekunMakeCallTest.m in Sources */,
+				B91EDD581B94019E8BC898BC /* ZekunMemoryWarningTest.m in Sources */,
+				9C904E2E9E5646B30AC12A7F /* ZekunMenuTest.m in Sources */,
+				9F9C8B4C57BABB8D96714FC2 /* ZekunMessageAlertTest.m in Sources */,
+				B2FC6B014F1EE0FA44F336A9 /* ZekunMultipleTabTest.m in Sources */,
+				AB132964C85B5321F11511A7 /* ZekunNavigationBarApiTest.m in Sources */,
+				C99BD53B843935BE36A57BCD /* ZekunNetWorkTest.m in Sources */,
+				1640E5854F01654861F27197 /* ZekunOnAppShowTest.m in Sources */,
+				C8B6E94710D55528F77F6E20 /* ZekunOpenDocument.m in Sources */,
+				C7D6CC08EB789A02933CFE4D /* ZekunPreviewImageTest.m in Sources */,
+				8556E82E4AE806E3FEE31C0C /* ZekunPullDownRefresh.m in Sources */,
+				839068B9DB0E230A56B072CD /* ZekunRefreshTest.m in Sources */,
+				3F085F965025E4AEA58586BC /* ZekunRouterNavigateBackTest.m in Sources */,
+				80202054A30E04223495B960 /* ZekunRouterNavigateToTest.m in Sources */,
+				6AE0B3FE8ED4573ABACCF5EE /* ZekunRouterRedirectToTest.m in Sources */,
+				8D3C883548665CCA1A80353C /* ZekunRouterRelaunchTest.m in Sources */,
+				CE57B2FBF191E04E2992F8B6 /* ZekunRouterSwitchTabTest.m in Sources */,
+				F44C75DD4690F5FCC634F8ED /* ZekunSaveAlbumApiTest.m in Sources */,
+				D8379402C53944B84F873F44 /* ZekunScrollViewTest.m in Sources */,
+				A883D1202A367A7A0AEEEAF5 /* ZekunScrollViewTests.m in Sources */,
+				9FD52DC5A9112EAD5491E16C /* ZekunSetScreenBrightnessTest.m in Sources */,
+				1EEF83F5D12C516835CD75E4 /* ZekunShopFlowTest.m in Sources */,
+				84347D6393E1C7CDF67AFABA /* ZekunShowActionSheetTest.m in Sources */,
+				78C259F1552BD2FA4D937D2E /* ZekunShowAndHideLoadingTest.m in Sources */,
+				9168D9C2554ED0BE670CE45D /* ZekunShowLoadingTest.m in Sources */,
+				BD08C7ABFE4F1798D4A8409A /* ZekunShowModalTest.m in Sources */,
+				30CD23C2F108B90D15FADEEC /* ZekunShowToastTest.m in Sources */,
+				BAA68B535147AE207F188F29 /* ZekunSingleAppTest.m in Sources */,
+				77DDE1A14145EBA7FB974A6A /* ZekunStorageTest.m in Sources */,
+				C6CA264DD4A0BFCD4D4BC35C /* ZekunTabBarTest.m in Sources */,
+				F3F68EF3F44722B833049573 /* ZekunVibrateTest.m in Sources */,
+				40514AD1CEA8CD3D9326AD5B /* ZekunVideoTest.m in Sources */,
+				DF458C0CD73E6BE53C5E1ABF /* ZekunViewTest.m in Sources */,
+				2FA791692F268D480DEBA54D /* ZekunWebViewApiTest.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6DA549BBBE1ADDA14648157C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B45572D9C8A06DFBC98463CD /* ZekunDemo */;
+			targetProxy = 882BE2DEFA082F02BB3199C1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		AECC914F5160BC44726379E6 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BD912782ED03E1CA19801BC7 /* Base */,
+				30E619BE92A614719F847E8E /* en */,
+				6D1407B0B8EE9ADEC6CC9E4C /* zh-Hans */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		3808B11193A04094CB6ACE17 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+			};
+			name = Debug;
+		};
+		F3873F738D8BF039B70BD223 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+			};
+			name = Release;
+		};
+		3D02704B65A18E9D5CBA4F80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				"OTHER_LDFLAGS" = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				GCC_PREFIX_HEADER = "ZekunDemo/PrefixHeader.pch";
+				INFOPLIST_FILE = "ZekunDemo/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.zekun.demo;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C58BD79D849719C03C6185D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				"OTHER_LDFLAGS" = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				GCC_PREFIX_HEADER = "ZekunDemo/PrefixHeader.pch";
+				INFOPLIST_FILE = "ZekunDemo/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.zekun.demo;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C9AC2290CF6CB8EC284EA86C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				"OTHER_LDFLAGS" = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				INFOPLIST_FILE = "ZekunDemoUITests/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.zekun.demo.uitests;
+				TEST_TARGET_NAME = ZekunDemo;
+			};
+			name = Debug;
+		};
+		16D8CC85CFAF82A56273A66B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				"OTHER_LDFLAGS" = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				INFOPLIST_FILE = "ZekunDemoUITests/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.zekun.demo.uitests;
+				TEST_TARGET_NAME = ZekunDemo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CAD7EA7B6D977D53E8BED68E /* Build configuration list for PBXProject "ZekunKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3808B11193A04094CB6ACE17 /* Debug */,
+				F3873F738D8BF039B70BD223 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		01550E6205DDA8780F614917 /* Build configuration list for PBXNativeTarget "ZekunDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D02704B65A18E9D5CBA4F80 /* Debug */,
+				C58BD79D849719C03C6185D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		325270E6AD13AEDA4CD0FBC0 /* Build configuration list for PBXNativeTarget "ZekunDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9AC2290CF6CB8EC284EA86C /* Debug */,
+				16D8CC85CFAF82A56273A66B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = C4E84759E262BBA1E5C75176 /* Project object */;
+}

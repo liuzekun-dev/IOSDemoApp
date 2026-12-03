@@ -1,0 +1,34 @@
+# ---- Xcode ----
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+.DS_Store
+
+# ---- CocoaPods ----
+Pods/
+Podfile.lock
+*.xcworkspace/xcuserdata/
+
+# ---- SDK 产物（按需放入 Vendor/，不入库）----
+Vendor/
+
+# ---- IDE ----
+.idea/
+.vscode/
+*.iml
+
+# ---- 本地改动前的备份快照 ----
+.zekun-backup-*/
+
+# ---- 生成器产出（按需保留）----
+tools/project.pbxproj.original
+tools/check*.py

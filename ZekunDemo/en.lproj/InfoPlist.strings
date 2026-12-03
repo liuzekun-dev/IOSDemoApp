@@ -1,0 +1,10 @@
+/*
+  InfoPlist.strings (en)
+  ZekunDemo
+*/
+
+NSCameraUsageDescription = "Used to scan QR codes for trial builds";
+NSLocationWhenInUseUsageDescription = "May be used by mini programs after you grant permission";
+NSMicrophoneUsageDescription = "May be used by mini programs after you grant permission";
+NSPhotoLibraryAddUsageDescription = "Used to save images from mini programs";
+NSPhotoLibraryUsageDescription = "Used to pick images for mini programs";
